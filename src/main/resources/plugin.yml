@@ -1,0 +1,6 @@
+name: anti
+version: '${project.version}'
+main: io.github.femboyservice.anti.Main
+authors: [ femboyservice ]
+description: Plugin 1.8.8 Spigot car on joue au son ici (enculé d'yzwiix et de darkness)
+depend: [ProtocolLib]
